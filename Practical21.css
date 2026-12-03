@@ -1,0 +1,4 @@
+body { font-family: 'Segoe UI', sans-serif; background: #0a0a0a; color: #eee; margin: 0; text-align: center; }
+h1 { color: #bb86fc; padding: 2rem 0; margin: 0; }
+.img-fluid { max-width: 100%; height: auto; }
+.gallery { display: flex; gap: 1rem; justify-content: center; padding: 2rem; flex-wrap: wrap; }

@@ -1,0 +1,8 @@
+body { font-family: 'Open Sans', sans-serif; background: #0d1117; color: #c9d1d9; margin: 0; padding: 2rem; display: flex; justify-content: center; }
+.terminal { background: #161b22; border: 1px solid #30363d; border-radius: 6px; width: 100%; max-width: 700px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.term-header { background: #21262d; padding: 10px 15px; border-bottom: 1px solid #30363d; font-weight: bold; color: #8b949e; display: flex; align-items: center; }
+.term-body { padding: 20px; line-height: 1.6; }
+h1 { color: #58a6ff; margin-top: 0; font-size: 1.8rem; }
+a { color: #58a6ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.prompt { color: #7ee787; font-weight: bold; }

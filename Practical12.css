@@ -1,0 +1,26 @@
+/* Inheritance */
+body { font-family: 'Montserrat', sans-serif; background: #0f0f0f; color: #d1d1d1; padding: 2rem; }
+
+/* 1. Element Selector */
+h1 { text-align: center; color: #bb86fc; }
+
+/* 2. Class Selector */
+.profile-card { background: #1a1a1a; max-width: 500px; margin: auto; padding: 2rem; border-radius: 12px; border: 1px solid #333; }
+
+/* 3. ID Selector */
+#dev-name { color: #03dac6; font-size: 2rem; margin-top: 0; }
+
+/* 4. Attribute Selector */
+a[target="_blank"] { color: #ffb74d; text-decoration: none; font-weight: bold; border-bottom: 1px dashed #ffb74d; }
+input[type="email"] { width: 100%; padding: 10px; background: #222; border: 1px solid #555; color: #fff; margin-top: 10px; }
+
+/* 5. Combined Selectors */
+.profile-card p { margin: 10px 0; line-height: 1.6; } /* Descendant */
+.profile-card > h2 { color: #fff; border-bottom: 1px solid #444; padding-bottom: 5px; } /* Child */
+h2 + p { color: #aaa; font-style: italic; } /* Adjacent Sibling */
+
+/* Specificity Demonstration */
+p { color: #888; }                   /* 0-0-1 */
+.spec-test { color: #4caf50; }       /* 0-1-0 */
+p.spec-test { color: #2196f3; }      /* 0-1-1 */
+#spec-winner { color: #bb86fc; font-weight:bold; } /* 1-0-0 WINS */

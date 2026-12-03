@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A11y Compliant Portal</title>
+    <link rel="stylesheet" href="Practical10.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+        <h1>University Access Portal</h1>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#main-content">Home</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section id="facilities" aria-labelledby="fac-head">
+            <h2 id="fac-head">Campus Infrastructure</h2>
+            <img src="assets/library.jpg" alt="Students studying in the well-lit modern university library" width="100%" style="border-radius: 8px;">
+            <p>Our infrastructure is designed to foster innovation and collaborative learning.</p>
+        </section>
+        
+        <section id="contact" aria-labelledby="contact-head">
+            <h2 id="contact-head">Accessibility Support Form</h2>
+            <form>
+                <label for="full-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="full-name" required aria-required="true">
+                
+                <label for="email-addr">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="email-addr" required aria-describedby="email-desc">
+                <span id="email-desc" style="display:block; margin-top:-1rem; margin-bottom:1.5rem; font-size:0.85rem; color:#aaa;">Used strictly for official correspondence.</span>
+                
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

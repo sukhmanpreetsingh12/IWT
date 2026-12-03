@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Portal | CodeCampus</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Practical19.css">
+</head>
+<body class="bg-dark">
+    
+    <!-- Navbar Component -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black custom-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-info" href="#">&lt;CodeCampus /&gt;</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portalNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="portalNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active text-info" href="#">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Assignments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Grades</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="text-white">Greetings, <span class="text-info">Sukhmanpreet</span></h2>
+            <span class="badge bg-success p-2 fs-6">Status: Enrolled</span>
+        </div>
+
+        <!-- Grid Cards -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card bg-body-tertiary h-100 border-secondary shadow">
+                    <div class="card-body text-center">
+                        <h5 class="card-title text-warning">Web Tech (26CSE0106)</h5>
+                        <p class="card-text text-muted">HTML5, CSS3, DOM Manipulation.</p>
+                        <button class="btn btn-outline-warning w-100 mt-2">Enter Module</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-body-tertiary h-100 border-secondary shadow">
+                    <div class="card-body text-center">
+                        <h5 class="card-title text-success">Data Structures</h5>
+                        <p class="card-text text-muted">Arrays, Trees, Graphs, Algorithms.</p>
+                        <button class="btn btn-outline-success w-100 mt-2">Enter Module</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-body-tertiary h-100 border-secondary shadow">
+                    <div class="card-body text-center">
+                        <h5 class="card-title text-danger">Mathematics</h5>
+                        <p class="card-text text-muted">Linear Algebra & Calculus.</p>
+                        <button class="btn btn-outline-danger w-100 mt-2">Enter Module</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Complex Form Component -->
+        <div class="card bg-black border-info shadow-lg">
+            <div class="card-header border-info text-info fw-bold fs-5 py-3">
+                Update Security Profile
+            </div>
+            <div class="card-body p-4">
+                <form class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label text-light">Official Name</label>
+                        <input type="text" class="form-control bg-dark text-white border-secondary" value="Sukhmanpreet Singh">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label text-light">University Email</label>
+                        <input type="email" class="form-control bg-dark text-white border-secondary" placeholder="sukhman@chitkara.edu.in">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label text-light">Academic Group</label>
+                        <select class="form-select bg-dark text-white border-secondary">
+                            <option selected>G2</option>
+                            <option>G1</option>
+                        </select>
+                    </div>
+                    <div class="col-md-8 d-flex align-items-end">
+                        <button type="submit" class="btn btn-info w-50 me-2 fw-bold text-dark">Save Changes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

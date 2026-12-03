@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Layout Grid</title>
+    <!-- Dark Mode Bootstrap Setup -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-light">
+    
+    <header class="bg-black py-5 text-center border-bottom border-secondary">
+        <h1 class="display-5 fw-bold text-info">Grid Architecture</h1>
+        <p class="lead text-secondary mb-0">Harnessing Bootstrap 5 Utility Classes</p>
+    </header>
+
+    <div class="container my-5">
+        <!-- Equal Columns -->
+        <h4 class="mb-3 text-uppercase text-muted small">Auto-Layout Columns</h4>
+        <div class="row g-4 text-center mb-5">
+            <div class="col-12 col-md-4">
+                <div class="p-4 bg-primary text-white rounded-3 shadow-sm border border-primary-subtle">
+                    <span class="fs-4 fw-semibold">Module 1</span>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="p-4 bg-success text-white rounded-3 shadow-sm border border-success-subtle">
+                    <span class="fs-4 fw-semibold">Module 2</span>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="p-4 bg-danger text-white rounded-3 shadow-sm border border-danger-subtle">
+                    <span class="fs-4 fw-semibold">Module 3</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Asymmetrical Layout -->
+        <h4 class="mb-3 text-uppercase text-muted small">Content + Sidebar</h4>
+        <div class="row g-4 mb-5">
+            <div class="col-lg-8">
+                <div class="p-4 bg-body-tertiary rounded-3 h-100 border border-secondary">
+                    <h2 class="text-warning">Primary Article Area</h2>
+                    <p class="text-light">Occupies 8/12 grid units on large screens. Stacks to 12/12 on mobile devices.</p>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="p-4 bg-secondary-subtle text-light rounded-3 h-100 border border-secondary">
+                    <h3 class="text-info">Widget Sidebar</h3>
+                    <p class="mb-0">Occupies 4/12 grid units.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Utility Class Demo -->
+        <div class="d-flex justify-content-between align-items-center bg-black p-4 rounded-pill border border-info">
+            <span class="text-info fw-bold letter-spacing">Flexbox Space-Between</span>
+            <button class="btn btn-outline-info rounded-pill px-4">Execute</button>
+        </div>
+    </div>
+</body>
+</html>

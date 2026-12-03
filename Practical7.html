@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Secure Reg | CodeCampus</title>
+    <link rel="stylesheet" href="Practical7.css">
+</head>
+<body>
+    <form action="#" method="post">
+        <h2 style="margin-top:0; color:#fff;">Validated Registration</h2>
+        
+        <label>Full Name *</label>
+        <input type="text" required minlength="4" maxlength="40" placeholder="Minimum 4 chars">
+        
+        <label>University Email *</label>
+        <input type="email" required placeholder="name@chitkara.edu.in">
+        
+        <label>Mobile Contact *</label>
+        <input type="text" pattern="[6-9][0-9]{9}" required title="10-digit number starting with 6-9">
+        
+        <label>Batch Year *</label>
+        <input type="number" min="2024" max="2030" required placeholder="e.g. 2026">
+        
+        <label>Date of Birth *</label>
+        <input type="date" min="2000-01-01" max="2010-12-31" required>
+        
+        <label>System Password *</label>
+        <input type="password" required minlength="8" placeholder="Min 8 characters">
+        
+        <button type="submit">Verify & Register</button>
+    </form>
+</body>
+</html>

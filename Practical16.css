@@ -1,0 +1,27 @@
+body { font-family: 'Segoe UI', sans-serif; background: #121212; color: #e0e0e0; max-width: 700px; margin: 3rem auto; padding: 2rem; background-color: #1a1a1a; border-radius: 12px; }
+h1, h2 { color: #03dac6; }
+
+/* Pseudo-classes */
+a { font-weight: bold; text-decoration: none; }
+a:link { color: #bb86fc; }
+a:visited { color: #888; }
+a:hover { color: #fff; text-decoration: underline; }
+
+input { padding: 10px; width: 100%; background: #222; border: 1px solid #444; color: #fff; border-radius: 6px; box-sizing: border-box; }
+input:focus { outline: none; border-color: #03dac6; background: #2a2a2a; }
+
+.zebra-list { list-style: none; padding: 0; }
+.zebra-list li { padding: 10px; background: #222; margin-bottom: 5px; border-radius: 4px; }
+.zebra-list li:nth-child(even) { background: #333; }
+.zebra-list li:first-child { border-left: 4px solid #03dac6; }
+.zebra-list li:last-child { border-left: 4px solid #bb86fc; }
+
+/* Pseudo-elements */
+::selection { background: #bb86fc; color: #000; }
+
+.drop-cap::first-letter { font-size: 3rem; color: #bb86fc; font-weight: bold; float: left; margin-right: 8px; line-height: 1; }
+.drop-cap::first-line { color: #fff; font-weight: bold; letter-spacing: 1px; }
+
+/* ::before and ::after */
+.status-badge::before { content: "● "; color: #03dac6; font-size: 1.2rem; }
+.price-tag::after { content: " (incl. GST)"; font-size: 0.75rem; color: #888; }

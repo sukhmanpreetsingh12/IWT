@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration | CodeCampus</title>
+    <link rel="stylesheet" href="Practical6.css">
+</head>
+<body>
+    <form action="#" method="post">
+        <h2>Developer Enrollment</h2>
+        
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter full name">
+        
+        <label>Secure Password</label>
+        <input type="password" placeholder="Create password">
+        
+        <label>Identity</label>
+        <div class="radio-group">
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Non-binary</label>
+        </div>
+        
+        <label>Tech Interests</label>
+        <div class="check-group">
+            <label><input type="checkbox" name="tech" value="frontend"> Frontend</label>
+            <label><input type="checkbox" name="tech" value="backend"> Backend</label>
+            <label><input type="checkbox" name="tech" value="ai"> AI/ML</label>
+        </div>
+        
+        <label>Program Selection</label>
+        <select>
+            <option>BE Computer Science (CSE)</option>
+            <option>BE Software Engineering</option>
+        </select>
+        
+        <label>Hostel Address</label>
+        <textarea rows="3" placeholder="Enter room details..."></textarea>
+        
+        <button type="submit" class="btn-submit">Submit Application</button>
+        <button type="reset" class="btn-reset">Clear Form</button>
+    </form>
+</body>
+</html>

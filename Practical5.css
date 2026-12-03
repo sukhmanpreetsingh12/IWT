@@ -1,0 +1,7 @@
+body { font-family: 'Montserrat', sans-serif; background: #0f0f0f; color: #eee; margin: 0; text-align: center; }
+header { background: #1a1a1a; padding: 3rem 1rem; border-bottom: 2px solid #03dac6; }
+h1 { color: #03dac6; margin: 0; font-size: 3rem; text-transform: uppercase; letter-spacing: 2px; }
+.media-container { max-width: 800px; margin: 2rem auto; padding: 1rem; background: #141414; border-radius: 12px; }
+img, video { max-width: 100%; border-radius: 8px; margin-top: 1rem; }
+audio { width: 100%; margin-top: 1rem; }
+figcaption { margin-top: 0.5rem; font-size: 0.9rem; color: #888; }

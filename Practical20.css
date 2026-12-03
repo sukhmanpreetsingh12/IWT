@@ -1,0 +1,8 @@
+body { font-family: 'Roboto', sans-serif; background-color: #121212; color: #ffffff; margin: 0; padding: 20px; }
+header { display: flex; justify-content: center; padding: 20px; background-color: #1e1e1e; border-radius: 8px; margin-bottom: 20px; }
+nav { text-align: center; margin-bottom: 20px; }
+nav a { color: #03dac6; text-decoration: none; font-weight: bold; margin: 0 10px; }
+.card-container { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.card { width: 30%; padding: 20px; border: 1px solid #333; background-color: #1e1e1e; border-radius: 8px; }
+.card h2 { color: #bb86fc; margin-top: 0; }
+img { max-width: 100%; height: auto; display: block; border-radius: 4px; }

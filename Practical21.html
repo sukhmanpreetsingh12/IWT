@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimized Event Load</title>
+    
+    <!-- 1. Preload LCP Image -->
+    <link rel="preload" as="image" href="assets/hero-opt-800.webp">
+    
+    <link rel="stylesheet" href="Practical21.css">
+</head>
+<body>
+    <h1>CyberNova Expo (Optimized)</h1>
+    
+    <!-- 2. Responsive Image with WebP format and width/height strictly defined -->
+    <picture>
+        <source type="image/webp" srcset="assets/hero-opt-400.webp 400w, assets/hero-opt-800.webp 800w" sizes="(max-width: 600px) 100vw, 800px">
+        <img src="assets/hero-fallback.jpg" width="800" height="450" alt="Main CyberNova Banner" class="img-fluid" fetchpriority="high">
+    </picture>
+    
+    <p style="margin: 2rem 0; font-size: 1.2rem; color: #03dac6;">Experience the optimized web.</p>
+    
+    <div class="gallery">
+        <!-- 3. Lazy loading for below-the-fold images -->
+        <img src="assets/gallery1.webp" width="350" height="200" loading="lazy" alt="Expo Setup" class="img-fluid" style="border-radius: 8px;">
+        <img src="assets/gallery2.webp" width="350" height="200" loading="lazy" alt="Guest Speaker" class="img-fluid" style="border-radius: 8px;">
+    </div>
+    
+    <!-- 4. Video preload none to save massive bandwidth -->
+    <video controls preload="none" width="800" class="img-fluid" poster="assets/vid-thumb.webp" style="margin-bottom: 3rem; border-radius: 8px;">
+        <source src="assets/promo-720p.webm" type="video/webm">
+        <source src="assets/promo-720p.mp4" type="video/mp4">
+    </video>
+</body>
+</html>

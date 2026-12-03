@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Integration Demo</title>
+    <!-- 2. Internal CSS -->
+    <style>
+        .internal-box { background: #1e1e1e; padding: 1.5rem; border-left: 4px solid #03dac6; border-radius: 4px; margin-bottom: 1.5rem; }
+        h2 { font-family: 'Segoe UI', sans-serif; color: #03dac6; }
+    </style>
+    <!-- 3. External CSS -->
+    <link rel="stylesheet" href="Practical11.css">
+</head>
+<body style="background: #121212; color: #e0e0e0; margin: 2rem;">
+    <!-- 1. Inline CSS -->
+    <h1 style="color: #bb86fc; text-align: center; border-bottom: 1px solid #333; padding-bottom: 1rem;">CSS Implementation Techniques</h1>
+    
+    <h2>Internal CSS Output</h2>
+    <div class="internal-box">
+        <p>This container utilizes styles defined within the &lt;style&gt; block in the document head.</p>
+    </div>
+
+    <h2>External CSS Output</h2>
+    <div class="external-box">
+        <p>This container utilizes styles linked from 'design.css'. Showcasing typography and shadow effects.</p>
+    </div>
+    
+    <h2>Color Formats & Units</h2>
+    <p>
+        <span style="color: cyan;">Named (cyan)</span> | 
+        <span style="color: #ff5722;">HEX (#ff5722)</span> | 
+        <span style="color: rgb(139, 195, 74);">RGB (Green)</span>
+    </p>
+    <p class="unit-demo">Using rem and em units for scalable typography.</p>
+</body>
+</html>

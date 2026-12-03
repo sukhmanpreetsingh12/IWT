@@ -1,0 +1,7 @@
+body { font-family: 'Open Sans', sans-serif; background: #0a0a0a; color: #dcdcdc; line-height: 1.6; margin: 0; }
+header, footer { background: #111; text-align: center; padding: 2rem 1rem; }
+h1 { color: #03dac6; margin-bottom: 0.5rem; }
+nav { background: #bb86fc; padding: 0.5rem; text-align: center; }
+nav a { color: #000; font-weight: bold; margin: 0 1rem; text-decoration: none; text-transform: uppercase; }
+main { max-width: 900px; margin: 2rem auto; padding: 0 2rem; }
+h2, h3 { color: #bb86fc; }
